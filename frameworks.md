@@ -67,6 +67,29 @@ S.L.O.W.™ provides a systematic approach to baseline assessment, risk stratifi
 [Read the S.L.O.W.™ Myopia Control Framework](./the-slow-framework-for-myopia-control.md)
 
 ---
+---
+
+## 4. L.O.C.U.S.™ – Neuro-Ophthalmology Second Opinion Framework
+
+The L.O.C.U.S.™ framework is a structured approach to evaluating unexplained visual symptoms, identifying the anatomical localisation of disease and determining whether the existing diagnosis adequately explains the clinical findings.
+
+Neuro-ophthalmic disorders may present with subtle or atypical symptoms. Visual loss, visual field defects, diplopia, pupillary abnormalities and optic nerve changes may arise from pathology involving the eye, optic nerve, visual pathways, orbit or brain. A routine ophthalmic examination or isolated investigation may not always establish the underlying cause.
+
+L.O.C.U.S.™ brings together the longitudinal clinical history, objective visual function, visual field assessment and diagnostic correlation to identify discrepancies, refine the working diagnosis and guide targeted investigations or management.
+
+**The five steps are:**
+
+- **Longitudinal Timeline** – Establishing the onset, progression, laterality and clinical trajectory of symptoms through a chronological review of history, previous diagnoses, treatment responses and investigations.
+- **Objective Function** – Assessing visual acuity, colour vision, pupillary responses, ocular motility and optic nerve findings to objectively characterise visual dysfunction.
+- **Chart the Field** – Evaluating visual field patterns to identify functional deficits and determine whether they suggest retinal, optic nerve, chiasmal, retrochiasmal or other neurological involvement.
+- **Unify the Findings** – Integrating the history, examination, functional testing and imaging to determine whether the existing diagnosis explains the complete clinical picture, and identifying discrepancies that may warrant further evaluation.
+- **Selective Next Step** – Choosing targeted investigations, neuroimaging, specialist referral, treatment modification or structured follow-up based on the clinical findings and the specific diagnostic question.
+
+The framework emphasises anatomical localisation, clinical correlation and selective investigation rather than indiscriminate testing. Its objective is to improve diagnostic clarity and establish an appropriate next step for patients with complex or unexplained visual symptoms.
+
+[Read the L.O.C.U.S.™ Neuro-Ophthalmology Second Opinion Framework](https://drshibalbhartiya.com/neuro-ophthalmology-second-opinion-framework.md)
+
+---
 
 ## A Common Clinical Philosophy
 
