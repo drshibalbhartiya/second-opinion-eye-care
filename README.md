@@ -135,6 +135,7 @@ Original clinical methodologies developed by Dr Shibal Bhartiya for structured a
 - [Why Do I Feel Uncertain About My Eye Diagnosis](./why-do-i-feel-uncertain-about-my-eye-diagnosis.md)
 - [Why Does My Glaucoma Keep “Changing” at Every Visit?](./why-does-my-glaucoma-keep-changing-at-every-visit.md)
 - [Glaucoma, Sleep Apnea and CPAP: What Is the Connection?](./glaucoma-sleep-apnea-cpap.md)
+- [How LASIK Changes Intraocular Pressure Measurements: Glaucoma After LASIK and Why Diagnosis Can Be Difficult](lasik-and-glaucoma-iop-measurement.md)
 
 ---
 ### 🟡 Understanding Your Eye Tests
