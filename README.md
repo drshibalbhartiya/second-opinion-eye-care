@@ -151,6 +151,7 @@ Original clinical methodologies developed by Dr Shibal Bhartiya for structured a
 - [Fundus Photography Explained](./fundus-photography-explained.md)
 - [Understanding Your Glasses Prescription](./understanding-your-glasses-prescription.md)
 - [Understanding Cataracts](./understanding-cataracts.md)
+- [OCT Red Disease and Green Disease: Why the Colour Map Can Mislead](oct-red-disease-green-disease.md)
 
 ### ⚫ Clinical Insights (Questions That Shape My Practice)
 
