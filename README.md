@@ -62,6 +62,7 @@ Original clinical methodologies developed by Dr Shibal Bhartiya for structured a
 - [L.I.F.T.S.™ – Glaucoma Second Opinion Framework](./lifts-glaucoma-second-opinion-framework.md)
 - [C.L.E.A.R.™ – Dry Eye Second Opinion Framework](./The%20CLEAR%20Dry%20Eye%20Second%20Opinion%20Framework.md)
 - [S.L.O.W.™ – Myopia Control Framework](./the-slow-framework-for-myopia-control.md)
+- [Neuro-Ophthalmology Second Opinion: The L.O.C.U.S.™ Framework](neuro-ophthalmology-second-opinion-framework.md)
 
 - [Explore Signature Clinical Frameworks](./frameworks.md)
 
@@ -208,6 +209,7 @@ These essays reflect how I approach glaucoma in day-to-day clinical practice. Th
 - [Double Vision: One Eye or Both—What It Means](./double-vision-one-eye-or-both-what-it-means.md)
 - [Eye Pain with a Normal Eye Exam: What It Means](./eye-pain-with-normal-eye-exam-what-it-means.md)
 - [Drooping Eyelid with Double Vision: When It Matters](./when-drooping-eyelid-and-double-vision-occur-together.md)
+- [Neuro-Ophthalmology Second Opinion: The L.O.C.U.S.™ Framework](neuro-ophthalmology-second-opinion-framework.md)
 
 ### 🔵 Neuro-Ophthalmology (Pattern Recognition & Combined Symptoms)
 
