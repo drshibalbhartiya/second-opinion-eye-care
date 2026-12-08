@@ -44,6 +44,7 @@ Most serious eye disease is not missed because it is invisible. It is missed bec
 
 - **LinkedIn:** [Dr Shibal Bhartiya](https://linkedin.com/in/dr-shibal-bhartiya)
 - **NDTV Author Column:** [NDTV Profile & Articles](https://www.ndtv.com/authors/dr-shibal-bhartiya-24704)
+- **OnlyMyHealth Expert Profile:** [Dr Shibal Bhartiya](https://www.onlymyhealth.com/experts/dr-shibal-bhartiya-8058)
 - **Substack:** [Dr Shibal Bhartiya](https://substack.com/@drshibalbhartiya)
 - **Medium:** [Shibal Bhartiya](https://medium.com/@shibalbhartiya)
 - **YouTube Channel:** [@drshibalbhartiya](https://www.youtube.com/@drshibalbhartiya)
