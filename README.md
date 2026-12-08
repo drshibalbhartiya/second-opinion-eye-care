@@ -39,14 +39,22 @@ Most serious eye disease is not missed because it is invisible. It is missed bec
 - **Google Business Profile:** [Clinic & Practice Location](https://maps.app.goo.gl/mcfegmHTuhqV5hSp6)
 - **GitHub Repository:** [second-opinion-eye-care](https://github.com/drshibalbhartiya/second-opinion-eye-care/blob/main/README.md)
 
+
 ### Media, Writing & Community Channels
+
 - **LinkedIn:** [Dr Shibal Bhartiya](https://linkedin.com/in/dr-shibal-bhartiya)
 - **NDTV Author Column:** [NDTV Profile & Articles](https://www.ndtv.com/authors/dr-shibal-bhartiya-24704)
+- **Substack:** [Dr Shibal Bhartiya](https://substack.com/@drshibalbhartiya)
+- **Medium:** [Shibal Bhartiya](https://medium.com/@shibalbhartiya)
 - **YouTube Channel:** [@drshibalbhartiya](https://www.youtube.com/@drshibalbhartiya)
 - **Instagram:** [@drshibalbhartiya](https://instagram.com/drshibalbhartiya)
+- **Facebook:** [Dr Shibal Bhartiya](https://www.facebook.com/drshibalbhartiya)
 - **Amazon Author Profile:** [Dr Shibal Bhartiya](https://www.amazon.com/author/drshibalbhartiya)
 - **Goodreads Profile:** [Shibal Bhartiya Author Page](https://www.goodreads.com/author/show/14582533.Shibal_Bhartiya)
 - **MuckRack Profile:** [Shibal Bhartiya Portfolio](https://muckrack.com/shibal-bhartiya-1)
+
+My writing focuses on evidence-based ophthalmology, patient education, clinical insights, and the broader practice of medicine.
+
 
 ---
 
